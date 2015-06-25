@@ -1,1 +1,1 @@
-Copyright Benjamin K ![CC](https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png) ©2015
+Copyright Benjamin K [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) ©2015
