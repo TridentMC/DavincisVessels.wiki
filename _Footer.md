@@ -1,1 +1,1 @@
-Copyright ©darkevilmac
+Copyright Benjamin K ![CC](https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png) ©2015
