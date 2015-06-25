@@ -1,1 +1,3 @@
 ![Anchor](https://raw.githubusercontent.com/darkevilmac/archimedes-ships-plus/master/wiki/Blocks/Anchor/anchor.png)
+
+Used if you need to anchor to a point consistently. Place one of these on the ground and activate it, then place one on your ship shift right click it and activate it to tether the anchors together. Now if you align within range of the anchor the ship will snap to the position of the ground anchor!
