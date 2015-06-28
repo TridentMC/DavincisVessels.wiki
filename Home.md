@@ -12,4 +12,4 @@ Welcome to the archimedes-ships-plus wiki! Here you can find recipes for blocks,
 * [Crate](https://github.com/darkevilmac/archimedes-ships-plus/wiki/Blocks---Crate)
 * [Engine](https://github.com/darkevilmac/archimedes-ships-plus/wiki/Blocks---Engine)
 * [Buffer](https://github.com/darkevilmac/archimedes-ships-plus/wiki/Blocks---Buffer)
-* [Sticky Buffer (Unimplemented)](https://github.com/darkevilmac/archimedes-ships-plus/wiki/Blocks---StickyBuffer)
+* [Sticky Buffer](https://github.com/darkevilmac/archimedes-ships-plus/wiki/Blocks---StickyBuffer)
