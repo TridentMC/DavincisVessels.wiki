@@ -13,3 +13,6 @@ Welcome to the archimedes-ships-plus wiki! Here you can find recipes for blocks,
 * [Engine](https://github.com/darkevilmac/archimedes-ships-plus/wiki/Blocks---Engine)
 * [Buffer](https://github.com/darkevilmac/archimedes-ships-plus/wiki/Blocks---Buffer)
 * [Sticky Buffer](https://github.com/darkevilmac/archimedes-ships-plus/wiki/Blocks---StickyBuffer)
+
+**Information**
+* [Ship Capabilities](https://github.com/darkevilmac/archimedes-ships-plus/wiki/Ship-Characteristics)
