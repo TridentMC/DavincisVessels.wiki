@@ -1,1 +1,1 @@
-Copyright Benjamin K ALL RIGHTS RESERVED ©2015
+All Wiki contents are MIT licensed.
