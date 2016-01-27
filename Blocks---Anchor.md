@@ -10,13 +10,13 @@ Used if you need to anchor to a point consistently. Do it in this order:
 
 You can read in the chat, that the position was saved.
 
-Both anchors will aling on **top of each other** with ONE BLOCK of space.
-Now if you align within range (about 20 blocks) of the anchor, the ship will snap to the position of the ground anchor!
+Both anchors will align on **top of each other** with ONE BLOCK of space.
+If you align within range (about 20 blocks) of the anchor, the ship will snap to the position of the ground anchor!
 
-HINTS TO AVOID GAMECRASHS:
+HINTS TO AVOID GAME CRASHES:
 
 If you move your ship, the Archimedes Ships Mod Plus creates a mobile entity, which is wrapped into an invisible four-side box. The edges of this box are the outermost (last) blocks on each side.
-**Make sure, that the ships-anchor-block is the deepest block on the bottom of your ship!!!**
+**Make sure that the ships-anchor-block is the deepest block on the bottom of your ship!!!**
 
-If it is not the deepest, the ship tryes to aling with the ground-anchor with one block space. The ground-anchor penetrates the four-side box. That is impossible because you cant fly through a mountain :).
+If it is not the deepest, the ship will try to align with the ground-anchor with exactly one block of space. The ground-anchor penetrates the four-side box. That is impossible because you cant fly through a mountain :).
 This crashes the game.
