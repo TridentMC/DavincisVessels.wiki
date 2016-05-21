@@ -1,6 +1,6 @@
 (Tested with MC 1.7.10)
 
-![Anchor](https://raw.githubusercontent.com/darkevilmac/archimedes-ships-plus/master/wiki/Blocks/Anchor/anchor.png)
+![Anchor](https://raw.githubusercontent.com/elytra/archimedes-ships-plus/1.9/wiki/Blocks/Anchor/anchor.png)
 
 Used if you need to anchor to a point consistently. Do it in this order:
 
