@@ -1,5 +1,5 @@
 ![Logo]
-(https://raw.githubusercontent.com/elytra/archimedes-ships-plus/master/wiki/logo.png)
+(https://raw.githubusercontent.com/elytra/archimedes-ships-plus/1.9/wiki/logo.png)
 
 Welcome to the archimedes-ships-plus wiki! Here you can find recipes for blocks, and examples of how they work. If you feel some information is missing let [darkevilmac](https://github.com/darkevilmac) know!
 
