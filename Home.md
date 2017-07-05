@@ -1,5 +1,4 @@
-![Logo]
-(https://raw.githubusercontent.com/elytra/davincis-vessels/1.10/wiki/logo.png)
+![Logo](https://raw.githubusercontent.com/elytra/davincis-vessels/1.10/wiki/logo.png)
 
 Welcome to the davincis-vessels wiki! Here you can find recipes for blocks, and examples of how they work. If you feel some information is missing let [darkevilmac](https://github.com/darkevilmac) know!
 
