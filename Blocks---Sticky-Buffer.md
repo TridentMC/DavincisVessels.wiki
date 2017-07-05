@@ -1,3 +1,3 @@
-![StickyBuffer](https://raw.githubusercontent.com/darkevilmac/archimedes-ships-plus/master/wiki/Blocks/Sticky Buffer/stickyBuffer.png)
+![StickyBuffer](https://github.com/elytra/DavincisVessels/raw/1.12/wiki/Blocks/Sticky%20Buffer/stickyBuffer.png)
 
 The Sticky buffer is the [Buffer](https://github.com/darkevilmac/archimedes-ships-plus/wiki/Blocks---Buffer)'s ship-based counterpart. It WILL be included in ship builds, but will exclude any other blocks (that don't have a direct connection to the [Ship Helm](https://github.com/darkevilmac/archimedes-ships-plus/wiki/Blocks---Helm) themselves otherwise)
