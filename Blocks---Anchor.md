@@ -20,3 +20,10 @@ If you move your ship, the Archimedes Ships Mod Plus creates a mobile entity, wh
 
 If it is not the deepest, the ship will try to align with the ground-anchor with exactly one block of space. The ground-anchor penetrates the four-side box. That is impossible because you cant fly through a mountain :).
 This crashes the game.
+
+USAGE IN 1.10.2
+1. Place one anchor on ground
+2. Right click on that anchor, it will give a GUI with a slot on the left.
+3. Place a second anchor in that slot, and click the Link button
+The anchor in the GUI will now be linked to the first anchor. Place that second anchor on your ship.
+When you align your ship while within range of the anchor on the ground, your ship will be moved. You may need to align your ship twice, first to position it above the anchor and second to align the ship in order to be disassembled.
